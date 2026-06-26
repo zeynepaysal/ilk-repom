@@ -24,5 +24,5 @@ Eğer şu an büyük bir şirkette yöneticiysen veya kendi startup'ını kurduy
 ## 💡 Son Commit Mesajı
 Sana geçmişten çok büyük bir **enerji** ve **inanç** gönderiyorum. 26 yaşındaki Zeynep'in çok havalı projeler yönettiğine ve harika bir Fullstack mimarı olduğuna eminim.
 
-`git commit -m "Gelecekteki başarılarıma ilk adım atıldı."`
-`git push origin master` 🚀
+`git commit -m "Gelecekteki başarılarıma ilk adım atıldı🚀"`
+
