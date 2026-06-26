@@ -1,10 +1,11 @@
-```markdown
+
 # 💻 Proje: Gelecekteki Zeynep v10.0
 
 ## 🛠️ Başlangıç Durumu (Haziran 2026)
 * **Geliştirici Yaşı:** 16
 * **Mevcut Seviye:** Junior Adayı / Meraklı Öğrenci
 * **Hedef:** Dünyaya yön veren idealist bir *Fullstack Developer* olmak.
+* *İlk repomu bugün açtım!* (Evet, bu README dosyası bir milat).
 
 > Babamın hep dediği gibi "Geleceği tahmin etmenin en iyi yolu, onu inşa etmektir."
 
